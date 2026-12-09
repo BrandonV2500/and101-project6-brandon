@@ -1,23 +1,23 @@
-# Project 5 - CharacterExplorer
+# Project 6 - CharacterExplorer (Part 2: RecyclerView Edition)
 
 Submitted by: **Brandon Vargas**
 
-**CharacterExplorer** is an Android application that uses the Rick and Morty API to display characters with their images, names, species, and statuses, allowing users to browse through characters sequentially using the CodePath AsyncHTTPClient library.
+**CharacterExplorer** is an Android application that uses the Rick and Morty API to display a vertically scrollable list of characters in a RecyclerView using the CodePath AsyncHTTPClient library.
 
-Time spent: **10** hours spent in total.
+Time spent: **X** hours spent in total.
 
 ## Application Features
 
 The following **required** functionality is completed:
 
-- [x] **API Integration**: Makes an API call to the Rick and Morty API using CodePath AsyncHTTPClient.
-- [x] **Data Display**: Displays at least three pieces of data for each API entry (Name, Species, Status, and Image).
-- [x] **Interactive Navigation**: Includes a working "Next Character" button that requests a new API entry (cycling IDs 1 through 20) and updates the displayed information.
-- [x] **Loading & Error Handling**: Displays loading states and handles network or parsing failures gracefully without crashing.
+- [x] **API Integration**: Makes an API call using AsyncHTTPClient to fetch a list of character entries from the Rick and Morty API (`https://rickandmortyapi.com/api/character?page=1`).
+- [x] **RecyclerView Implementation**: Implements a RecyclerView to display a list of API entries.
+- [x] **Data Display**: Every row in the RecyclerView displays at least three pieces of data for each item (character image, name, species, and status).
+- [x] **Vertical Scrolling**: Users can scroll vertically through the list of characters, with repeated character cards continuing beyond the visible screen.
 
 The following **optional** features are unimplemented:
 - [ ] Additional filtering or search functionality.
-- [ ] Favorites list.
+- [ ] Pull-to-refresh or infinite scrolling.
 
 ## Walkthrough Video
 
@@ -30,12 +30,12 @@ The following **optional** features are unimplemented:
 ## API Choice
 
 - **Chosen API**: Rick and Morty API ([Documentation](https://rickandmortyapi.com/documentation))
-- **Endpoint Used**: `https://rickandmortyapi.com/api/character/{id}`
-- **Data Retrieved**: Character name (`name`), species (`species`), status (`status`), and avatar image (`image`).
+- **Endpoint Used**: `https://rickandmortyapi.com/api/character?page=1`
+- **Data Retrieved**: Character list containing name (`name`), species (`species`), status (`status`), and avatar image (`image`).
 
 ## Notes
 
-Implementing pagination/cycling from ID 1 to 20 using the CodePath AsyncHTTPClient and Picasso for image loading provided a seamless experience for retrieving live JSON data from the Rick and Morty API.
+Transitioning from a single-item view to a RecyclerView displaying multiple character entries retrieved from the Rick and Morty API page endpoint (`page=1`) with Picasso image loading and custom ViewHolder/Adapter implementation.
 
 ## License
 

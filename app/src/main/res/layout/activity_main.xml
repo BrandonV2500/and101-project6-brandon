@@ -3,63 +3,27 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center_horizontal"
-    android:padding="24dp"
     android:background="#FAFAFA">
 
     <TextView
         android:id="@+id/tvTitle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/character_explorer_title"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:textColor="#222222"
-        android:layout_marginBottom="20dp" />
-
-    <ImageView
-        android:id="@+id/ivCharacter"
-        android:layout_width="220dp"
-        android:layout_height="220dp"
-        android:scaleType="centerCrop"
-        android:contentDescription="@string/character_image_desc"
-        android:background="#E0E0E0"
-        android:layout_marginBottom="20dp" />
-
-    <TextView
-        android:id="@+id/tvName"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/loading_name"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:textColor="#333333"
-        android:layout_marginBottom="10dp" />
-
-    <TextView
-        android:id="@+id/tvSpecies"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/loading_species"
-        android:textSize="16sp"
-        android:textColor="#555555"
-        android:layout_marginBottom="8dp" />
-
-    <TextView
-        android:id="@+id/tvStatus"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="@string/loading_status"
-        android:textSize="16sp"
-        android:textColor="#555555"
-        android:layout_marginBottom="24dp" />
-
-    <Button
-        android:id="@+id/btnNext"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/next_character"
-        android:textSize="16sp"
-        android:padding="12dp" />
+        android:text="@string/character_explorer_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewCharacters"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp" />
 
 </LinearLayout>
