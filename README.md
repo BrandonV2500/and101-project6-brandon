@@ -4,7 +4,7 @@ Submitted by: **Brandon Vargas**
 
 **CharacterExplorer** is an Android application that uses the Rick and Morty API to display a vertically scrollable list of characters in a RecyclerView using the CodePath AsyncHTTPClient library.
 
-Time spent: **X** hours spent in total.
+Time spent: **10** hours spent in total.
 
 ## Application Features
 
@@ -22,10 +22,12 @@ The following **optional** features are unimplemented:
 ## Walkthrough Video
 
 <div align="center">
-  <img src="[GIF-URL-HERE]" alt="Video Walkthrough" width="300" />
+  <a href="https://imgur.com/a/4xkIHvd">
+    <img src="https://imgur.com/a/4xkIHvd" alt="Video Walkthrough" width="300" />
+  </a>
 </div>
 
-*(Note: Replace placeholder with actual walkthrough GIF link once recorded.)*
+[Walkthrough Video Link](https://imgur.com/a/4xkIHvd)
 
 ## API Choice
 
